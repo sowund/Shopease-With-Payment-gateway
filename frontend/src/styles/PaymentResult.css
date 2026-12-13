@@ -1,0 +1,180 @@
+.result-section {
+  padding: 48px 0;
+}
+
+.result-card {
+  max-width: 540px;
+  margin: 0 auto;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 40px 32px;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+}
+
+.result-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin: 0 auto 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.result-icon.is-success {
+  background-color: var(--success-soft);
+  color: var(--success);
+}
+
+.result-icon.is-failed {
+  background-color: var(--danger-soft);
+  color: var(--danger);
+}
+
+.result-badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.result-badge.is-success {
+  background-color: var(--success-soft);
+  color: var(--success);
+}
+
+.result-badge.is-failed {
+  background-color: var(--danger-soft);
+  color: var(--danger);
+}
+
+.result-title {
+  margin: 0 0 8px;
+  font-size: 1.65rem;
+  font-weight: 700;
+}
+
+.result-message {
+  margin: 0 0 26px;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.result-details {
+  margin: 0 0 24px;
+  padding: 18px 20px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-page);
+  border: 1px solid var(--border);
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  font-size: 0.9rem;
+}
+
+.detail-row dt {
+  color: var(--text-secondary);
+}
+
+.detail-row dd {
+  margin: 0;
+  font-weight: 600;
+  color: var(--text-primary);
+  word-break: break-all;
+  text-align: right;
+}
+
+.detail-row dd.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.84rem;
+}
+
+.status-paid {
+  color: var(--success) !important;
+}
+
+.status-failed {
+  color: var(--danger) !important;
+}
+
+.amount-paid {
+  font-size: 1.02rem;
+  font-weight: 700 !important;
+}
+
+.result-items {
+  text-align: left;
+  margin-bottom: 26px;
+}
+
+.result-items h2 {
+  margin: 0 0 10px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.result-items ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.result-items li {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+}
+
+.result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+@media (max-width: 540px) {
+  .result-card {
+    padding: 28px 20px;
+  }
+
+  .detail-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+
+  .detail-row dd {
+    text-align: left;
+  }
+}
+
+@media print {
+  .navbar,
+  .footer,
+  .no-print {
+    display: none !important;
+  }
+
+  .result-card {
+    box-shadow: none;
+    border: 1px solid #ccc;
+  }
+}
