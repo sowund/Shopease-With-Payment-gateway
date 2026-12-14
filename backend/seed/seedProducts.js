@@ -11,7 +11,7 @@ export const initialProducts = [
     name: "SoftBag",
     description:
       "Lightweight everyday tote crafted with durable water-resistant fabric and padded inner compartments.",
-    price: 1,
+    price: 600,
     image: "/images/bag.png",
     category: "Accessories",
     stock: 25,
