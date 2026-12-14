@@ -1,6 +1,6 @@
 # ShopEase – Modern Lifestyle Store
 
-A full-stack MERN e-commerce application built with **React, Vite, Node.js, Express.js, MongoDB (Mongoose), JWT Authentication (RBAC), and Razorpay Test Mode**.
+A full-stack MERN e-commerce application built with **React, Vite, Node.js, Express.js, MongoDB (Mongoose), JWT Authentication (RBAC), and Razorpay Live Mode for Payment**.
 
 ## Key Features
 
