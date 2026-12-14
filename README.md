@@ -18,7 +18,7 @@ A full-stack MERN e-commerce application built with **React, Vite, Node.js, Expr
 - **Database:** MongoDB / MongoDB Atlas
 - **Authentication & Security:** JWT (`jsonwebtoken`), `bcryptjs`, HMAC-SHA256 signature verification
 - **Payments:** Razorpay Node.js SDK & Checkout
-- **Deployment:** Vercel (Frontend)
+- **Deployment:** Vercel (Frontend), Render (Backend), MongoDB Atlas (Database)
 
 ## Application Architecture
 1. **Client (`frontend/`):** React + Vite SPA managing cart and auth state via Context API (`CartContext`, `AuthContext`) and communicating with the backend over REST (`/api/v1/*`).
@@ -26,7 +26,7 @@ A full-stack MERN e-commerce application built with **React, Vite, Node.js, Expr
 3. **Database & Payment Gateway:** MongoDB stores users, products (12 items across 4 categories), and orders. Checkout calculates totals server-side from MongoDB prices, creates a Razorpay order, and verifies the `HMAC-SHA256` signature before marking the order paid and decrementing stock.
 
 ## Live Demo & Screenshots
-- **Live Demo (Vercel):** `https://shopease-with-payment-gateway.vercel.app/payment-success?orderId=6b1f8a162cc99a738bada919`
+- **Live Demo (Vercel):** `https://shopease-with-payment-gateway.vercel.app/`
 - **Screenshots:** Add screenshots of the Storefront, Cart/Checkout, Razorpay Payment, and Admin Dashboard here.
 
 ## AI Development Experience (Code0)
