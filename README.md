@@ -12,6 +12,30 @@ A full-stack MERN e-commerce application built with **React, Vite, Node.js, Expr
   - **Admin Dashboard (`/admin`)**: View verified revenue KPIs, filter orders, update fulfillment status (`Processing`, `Shipped`, `Delivered`, `Cancelled`), and create/edit/delete products.
 - **Secure Razorpay Test Mode Checkout**: Server-side order total calculation from trusted MongoDB prices, HMAC-SHA256 signature verification, stock decrement on verified payment, and dedicated Success (with printable receipt) & Failure pages.
 
+## Technologies Used
+- **Frontend:** React, Vite, React Router, Context API, CSS3
+- **Backend:** Node.js, Express.js, Mongoose
+- **Database:** MongoDB / MongoDB Atlas
+- **Authentication & Security:** JWT (`jsonwebtoken`), `bcryptjs`, HMAC-SHA256 signature verification
+- **Payments:** Razorpay Node.js SDK & Checkout
+- **Deployment:** Vercel (Frontend)
+
+## Application Architecture
+1. **Client (`frontend/`):** React + Vite SPA managing cart and auth state via Context API (`CartContext`, `AuthContext`) and communicating with the backend over REST (`/api/v1/*`).
+2. **API Server (`backend/`):** Express.js server with role-based middleware (`requireAuth`, `requireAdmin`), controllers for auth, products, orders, payments, and admin management.
+3. **Database & Payment Gateway:** MongoDB stores users, products (12 items across 4 categories), and orders. Checkout calculates totals server-side from MongoDB prices, creates a Razorpay order, and verifies the `HMAC-SHA256` signature before marking the order paid and decrementing stock.
+
+## Live Demo & Screenshots
+- **Live Demo (Vercel):** `https://shopease-with-payment-gateway.vercel.app/payment-success?orderId=6b1f8a162cc99a738bada919`
+- **Screenshots:** Add screenshots of the Storefront, Cart/Checkout, Razorpay Payment, and Admin Dashboard here.
+
+## AI Development Experience (Code0)
+During development, I used **Code0** in VS Code to accelerate implementation, refactor code, and troubleshoot deployment issues while reviewing and validating every change:
+1. **Catalog & Seed Expansion:** Expanded `backend/seed/seedProducts.js` from 4 to 12 products across 4 categories (Accessories, Electronics, Outerwear, Apparel) and configured a ₹1 test item (`SoftBag`) for live payment testing.
+2. **Razorpay Payment Integration:** Implemented and verified server-side order creation (`POST /api/v1/payment/process`) and `HMAC-SHA256` signature verification (`POST /api/v1/payment/verify`) with automatic stock decrement.
+3. **Role-Based Auth & Dashboards:** Structured JWT authentication (`requireAuth`, `requireAdmin`) and separate User (`/my-orders`) and Admin (`/admin`) dashboards.
+4. **Production Database & Deployment Troubleshooting:** Diagnosed why new seeded products were not appearing on Vercel and ran the seed/update scripts against the production MongoDB Atlas cluster.
+
 ## Project Structure
 
 ```text
