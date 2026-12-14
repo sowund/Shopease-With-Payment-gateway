@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#f5f4f0"/>
+  <g transform="translate(80, 55)">
+    <!-- Shirt body -->
+    <path d="M85,25 L155,25 L220,75 L200,125 L175,112 L175,280 L65,280 L65,112 L40,125 L20,75 Z" fill="#ffffff" stroke="#d8d5ce" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Collar -->
+    <path d="M85,25 L120,62 L155,25" fill="none" stroke="#c8c4bc" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M85,25 L95,55 L120,62 L145,55 L155,25" fill="#f9f8f5" stroke="#d0ccc4" stroke-width="2"/>
+    <!-- Placket -->
+    <line x1="120" y1="62" x2="120" y2="280" stroke="#e2dfd8" stroke-width="3"/>
+    <!-- Buttons -->
+    <circle cx="120" cy="85" r="3" fill="#b8b3aa"/>
+    <circle cx="120" cy="125" r="3" fill="#b8b3aa"/>
+    <circle cx="120" cy="165" r="3" fill="#b8b3aa"/>
+    <circle cx="120" cy="205" r="3" fill="#b8b3aa"/>
+    <circle cx="120" cy="245" r="3" fill="#b8b3aa"/>
+    <!-- Pocket -->
+    <path d="M138,105 L164,105 L164,132 Q151,140 138,132 Z" fill="#faf9f6" stroke="#dcd8d0" stroke-width="2"/>
+  </g>
+</svg>

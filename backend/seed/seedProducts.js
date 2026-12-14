@@ -11,7 +11,7 @@ export const initialProducts = [
     name: "SoftBag",
     description:
       "Lightweight everyday tote crafted with durable water-resistant fabric and padded inner compartments.",
-    price: 600,
+    price: 1,
     image: "/images/bag.png",
     category: "Accessories",
     stock: 25,
@@ -42,6 +42,78 @@ export const initialProducts = [
     image: "/images/jeans.jpg",
     category: "Apparel",
     stock: 30,
+  },
+  {
+    name: "Minimalist Leather Wallet",
+    description:
+      "Slim RFID-blocking bifold wallet crafted from full-grain vegetable-tanned leather with 6 card slots.",
+    price: 950,
+    image: "/images/wallet.jpg",
+    category: "Accessories",
+    stock: 40,
+  },
+  {
+    name: "Classic Chronograph Watch",
+    description:
+      "Brushed stainless steel minimalist chronograph with sapphire crystal and genuine leather strap.",
+    price: 4200,
+    image: "/images/watch.jpg",
+    category: "Accessories",
+    stock: 15,
+  },
+  {
+    name: "Smart Fitness Watch",
+    description:
+      "AMOLED health and fitness tracker with continuous heart-rate monitoring, GPS, and 7-day battery life.",
+    price: 3500,
+    image: "/images/smartwatch.jpg",
+    category: "Electronics",
+    stock: 22,
+  },
+  {
+    name: "Portable Bluetooth Speaker",
+    description:
+      "Compact IPX7 waterproof wireless speaker delivering 360-degree rich audio and 12-hour playtime.",
+    price: 2100,
+    image: "/images/speaker.jpg",
+    category: "Electronics",
+    stock: 28,
+  },
+  {
+    name: "Wool Trench Coat",
+    description:
+      "Double-breasted tailored wool-blend overcoat with horn buttons and a removable waist belt.",
+    price: 7500,
+    image: "/images/trench-coat.jpg",
+    category: "Outerwear",
+    stock: 12,
+  },
+  {
+    name: "Quilted Puffer Vest",
+    description:
+      "Lightweight insulated matte-finish puffer vest designed for effortless layering in cool weather.",
+    price: 2800,
+    image: "/images/puffer-vest.jpg",
+    category: "Outerwear",
+    stock: 20,
+  },
+  {
+    name: "Classic Oxford Shirt",
+    description:
+      "Crisp breathable 100% organic cotton button-down shirt tailored for both casual and formal wear.",
+    price: 1600,
+    image: "/images/oxford-shirt.svg",
+    category: "Apparel",
+    stock: 35,
+  },
+  {
+    name: "Merino Knit Sweater",
+    description:
+      "Fine-gauge 100% merino wool crewneck sweater with ribbed cuffs and a soft, pill-resistant finish.",
+    price: 2400,
+    image: "/images/sweater.svg",
+    category: "Apparel",
+    stock: 24,
   },
 ];
 

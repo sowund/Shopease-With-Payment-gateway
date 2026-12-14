@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#f5f4f0"/>
+  <g transform="translate(75, 65)">
+    <!-- Sweater body -->
+    <path d="M85,25 Q125,48 165,25 L235,78 L212,240 L186,238 L190,112 L185,268 L65,268 L60,112 L64,238 L38,240 L15,78 Z" fill="#1e2d4a" stroke="#152036" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Ribbed neckline -->
+    <path d="M85,25 Q125,52 165,25" fill="none" stroke="#2c3e63" stroke-width="8" stroke-linecap="round"/>
+    <!-- Ribbed hem & cuffs -->
+    <rect x="65" y="254" width="120" height="14" rx="2" fill="#162238"/>
+    <rect x="37" y="226" width="28" height="14" rx="2" transform="rotate(6 51 233)" fill="#162238"/>
+    <rect x="185" y="226" width="28" height="14" rx="2" transform="rotate(-6 199 233)" fill="#162238"/>
+  </g>
+</svg>
